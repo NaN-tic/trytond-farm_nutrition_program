@@ -32,11 +32,11 @@ msgstr "ID"
 
 msgctxt "field:farm.nutrition.program,max_consumed_feed:"
 msgid "Max Consumed Feed (Kg)"
-msgstr ""
+msgstr "Consum màxim de pinso (kg)"
 
 msgctxt "field:farm.nutrition.program,min_consumed_feed:"
 msgid "Min Consumed Feed (Kg)"
-msgstr ""
+msgstr "Consum mínim de pinso (kg)"
 
 msgctxt "field:farm.nutrition.program,product:"
 msgid "Product"
@@ -70,7 +70,6 @@ msgctxt "model:ir.action,name:wizard_bom_open"
 msgid "BOMs"
 msgstr "Llistes de materials"
 
-#, fuzzy
 msgctxt "model:ir.ui.menu,name:menu_nutrition_programs"
 msgid "Nutrition Programs"
 msgstr "Programes de nutrició"
@@ -100,5 +99,13 @@ msgid "Nutrition Program"
 msgstr "Programa de nutrició"
 
 msgctxt "view:farm.nutrition.program:"
+msgid "Nutrition Programs"
+msgstr "Programes de nutrició"
+
+msgctxt "model:farm.nutrition.program,string:"
+msgid "Farm Nutrition Program"
+msgstr "Programa de nutrició"
+
+msgctxt "model:ir.action.act_window,name:act_nutrition_program"
 msgid "Nutrition Programs"
 msgstr "Programes de nutrició"
